@@ -1,0 +1,6 @@
+{
+  "name": "Atlas of Monuments",
+  "description": "Explore iconic world architecture in interactive 3D with procedurally synthesized regional ambient soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
